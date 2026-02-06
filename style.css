@@ -1,0 +1,27 @@
+
+#card {
+    margin: auto;
+    width: 700px;
+    background-color: aqua;
+    padding: 30px;
+}
+
+
+body {
+    background-color: antiquewhite;
+}
+
+input {
+    padding: 10px 5px;
+}
+
+textarea {
+    resize: none;
+}
+select {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #f1f1f1;
+}
